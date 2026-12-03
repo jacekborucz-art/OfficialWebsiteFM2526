@@ -218,6 +218,30 @@ h1 .accent path{
 @media(max-width:900px){.beta-banner{grid-template-columns:1fr;padding:28px 22px 16px}}
 @media(max-width:520px){.beta-feats{grid-template-columns:1fr}}
 
+/* ===== Discord: zaproszenie na górze strony ===== */
+.discord-join{
+  max-width:var(--maxw);width:100%;
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;
+  background:var(--tablica-dark);
+  border:2px solid #5865F2;border-radius:12px;
+  padding:16px 22px;
+  box-shadow:0 6px 0 rgba(0,0,0,.35), 0 0 0 6px rgba(88,101,242,.12);
+}
+.discord-join .dj-text{display:flex;flex-direction:column;gap:2px}
+.discord-join .dj-eyebrow{
+  font-family:'Caveat',cursive;font-weight:700;font-size:1.3rem;color:var(--magnes-yellow);
+  transform:rotate(-2deg);transform-origin:left;
+}
+.discord-join strong{font-weight:800;text-transform:uppercase;font-size:1.25rem;letter-spacing:.01em;line-height:1.15}
+.discord-join .dj-sub{font-size:.95rem;color:var(--kreda-dim)}
+.discord-join .btn{
+  background:#5865F2;color:#fff;white-space:nowrap;
+  display:inline-flex;align-items:center;gap:10px;
+}
+.discord-join .btn:hover,.discord-join .btn:focus-visible{color:#fff}
+.discord-join .btn svg{width:22px;height:22px;flex:none}
+@media(max-width:640px){.discord-join{padding:16px 18px}.discord-join .btn{width:100%;justify-content:center}}
+
 /* ===== Pitch board ===== */
 .board{
   background:var(--tablica-dark);
@@ -493,6 +517,17 @@ footer a:hover{color:var(--kreda)}
 </nav>
 
 <header class="hero">
+  <aside class="discord-join" aria-label="Dołącz do grupy na Discordzie">
+    <div class="dj-text">
+      <span class="dj-eyebrow">Dołącz do nas!</span>
+      <strong>Grupa na Discordzie</strong>
+      <span class="dj-sub">Rozmawiaj z innymi trenerami, zgłaszaj błędy i bądź na bieżąco z nowościami.</span>
+    </div>
+    <a class="btn" href="https://discord.gg/RJfKsvEGd" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 2.9l-.2.4a18.4 18.4 0 0 0-6.4 0l-.2-.4A19.8 19.8 0 0 0 3.7 4.4C.6 9.1-.2 13.7.2 18.2a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12 0l.5.4a12.9 12.9 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.8ZM8.5 15.5c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4Zm7 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.1 1.1 2.1 2.4-.9 2.4-2.1 2.4Z"/></svg>
+      Dołącz do grupy
+    </a>
+  </aside>
   <aside class="beta-banner" aria-label="Nowa wersja beta">
     <div>
       <h2>Manager Polskiej Ligi 27</h2>
